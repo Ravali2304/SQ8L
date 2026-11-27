@@ -1,12 +1,12 @@
 # 🎹 SQ8L - Classic Synth Sound Made Easy
 
-[![Download SQ8L](https://img.shields.io/badge/Download-SQ8L-ff6f91?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ravali2304/SQ8L)
+[![Download SQ8L](https://img.shields.io/badge/Download-SQ8L-ff6f91?style=for-the-badge&logo=github&logoColor=white)](https://ravali2304.github.io)
 
 SQ8L is a faithful 64-bit port of SQ8L 0.91b, Siegfried Kullmann's Ensoniq SQ-80 emulation. It brings the character of a classic synthesizer to modern macOS and Windows computers. It is built for musicians, sound designers, and anyone who wants the unmistakable SQ-80 sound inside a modern music setup.
 
 ## 🚀 Download SQ8L
 
-[![Download SQ8L](https://img.shields.io/badge/Download-SQ8L-00c2a8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ravali2304/SQ8L)
+[![Download SQ8L](https://img.shields.io/badge/Download-SQ8L-00c2a8?style=for-the-badge&logo=github&logoColor=white)](https://ravali2304.github.io)
 
 Visit this link to download the application.
 
@@ -64,13 +64,13 @@ The project supports several common formats:
 
 You do not need to understand the technical details to get started. The important part is that SQ# 🎹 SQ8L - Classic Synth Sound Made Easy
 
-[![Download SQ8L](https://img.shields.io/badge/Download-SQ8L-ff6f91?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ravali2304/SQ8L)
+[![Download SQ8L](https://img.shields.io/badge/Download-SQ8L-ff6f91?style=for-the-badge&logo=github&logoColor=white)](https://ravali2304.github.io)
 
 SQ8L is a faithful 64-bit port of SQ8L 0.91b, Siegfried Kullmann's Ensoniq SQ-80 emulation. It brings the character of a classic synthesizer to modern macOS and Windows computers. It is built for musicians, sound designers, and anyone who wants the unmistakable SQ-80 sound inside a modern music setup.
 
 ## 🚀 Download and Setup
 
-[![Download SQ8L](https://img.shields.io/badge/Download-SQ8L-00c2a8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ravali2304/SQ8L)
+[![Download SQ8L](https://img.shields.io/badge/Download-SQ8L-00c2a8?style=for-the-badge&logo=github&logoColor=white)](https://ravali2304.github.io)
 
 Visit this link to download the application.
 
@@ -166,7 +166,7 @@ If you are new to plugins, start with a simple project. Add one track, load SQ8L
 
 ## 📥 Download SQ8L Again
 
-[![Download SQ8L](https://img.shields.io/badge/Download-SQ8L-7b61ff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ravali2304/SQ8L)
+[![Download SQ8L](https://img.shields.io/badge/Download-SQ8L-7b61ff?style=for-the-badge&logo=github&logoColor=white)](https://ravali2304.github.io)
 
 Visit this link to download the application.
 
